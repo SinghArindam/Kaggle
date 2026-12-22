@@ -10,8 +10,8 @@
   "enable_tpu": false,
   "enable_internet": false,
   "keywords": [
-    "package",
-    "gpu"
+    "gpu",
+    "package"
   ],
   "dataset_sources": [],
   "kernel_sources": [
