@@ -10,10 +10,10 @@
   "enable_tpu": false,
   "enable_internet": true,
   "keywords": [
+    "languages",
     "nlp",
-    "text generation",
     "text",
-    "languages"
+    "text generation"
   ],
   "dataset_sources": [],
   "kernel_sources": [],
